@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Thasfiya 🎀</h1>
 
 ## About me🌟
-~🎓 Software Engineering Student at Metropolitan University  
-~🌱 Always learning, building, and exploring new possibilities  
+- 🎓 Software Engineering Student at Metropolitan University  
+- 🌱 Always learning, building, and exploring new possibilities  
 
 ## 🌐 Socials
 
