@@ -1,23 +1,18 @@
 <h1 align="center">Hi, I'm Thasfiya 🎀</h1>
+<p align="center">Software Engineering Student</p>
 
-## About me🌟
-~🎓 Software Engineering Student at Metropolitan University  
-~🌱 Always learning, building, and exploring new possibilities  
+## 🚀 About Me
+🎓 Software Engineering Student at Metropolitan University  
+🌱 Always learning, building, and exploring new possibilities
 
-## 🌐 Socials
+## 🛠️ Skills
+Object-Oriented Programming · Java Swing · HTML
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thasfiya-thasnim-126847384/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:thasfiyathasnim22@gmail.com)
+## ⚙️ Tools
+MySQL · Git · GitHub · IntelliJ IDEA · VS Code
 
-## 💻 Tech Stack
+## 💻 Languages
+C · C++ · Java · Python
 
-[![Tech Stack](https://skillicons.dev/icons?i=c,cpp,java,python,html,mysql,git,github,idea,vscode&theme=light)](https://skillicons.dev)
-
-
-
-## 💌 Favourite Quote
-
-> To know that even one life has breathed easier because I have lived. That is to have succeeded. <3
-
----
-
+## 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/thasfiya-thasnim-126847384/) · [Email](mailto:thasfiyathasnim22@gmail.com)
