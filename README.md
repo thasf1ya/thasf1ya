@@ -12,9 +12,7 @@
 
 [![Tech Stack](https://skillicons.dev/icons?i=c,cpp,java,python,html,mysql,git,github,idea,vscode&theme=light)](https://skillicons.dev)
 
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white)
-![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)
+
 
 ## 💌 Favourite Quote
 
