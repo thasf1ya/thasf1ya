@@ -4,10 +4,6 @@
 - 🎓 Software Engineering Student at Metropolitan University  
 - 🌱 Always learning, building, and exploring new possibilities  
 
-## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thasfiya-thasnim-126847384/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:thasfiyathasnim22@gmail.com)
 
 ## 💻 Tech Stack
 
@@ -18,6 +14,12 @@
 ## 💌 Favourite Quote
 
 > To know that even one life has breathed easier because I have lived. That is to have succeeded. <3
+
+
+## 🌐 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thasfiya-thasnim-126847384/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:thasfiyathasnim22@gmail.com)
 
 ---
 
