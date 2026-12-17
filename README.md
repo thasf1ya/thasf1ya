@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Thasfiya 🎀</h1>
+<h1 align="center">Hi, I'm Thasfiya🎀</h1>
 
 ## About me🌟
 - 🎓 Software Engineering Student at Metropolitan University  
